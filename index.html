@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050b14">
+  <meta name="description" content="Sammy Meskwet Kipyegon — AI data annotation, LLM evaluation and multilingual language specialist with a background in Medical Laboratory Science.">
+  <link rel="icon" type="image/png" href="data:image/png;base64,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">
+  <title>Sammy Meskwet Kipyegon | AI Data & Language Specialist</title>
+  <style>
+    :root {
+      --bg: #050b14;
+      --panel: #0b1a2a;
+      --panel-2: #12283d;
+      --text: #eaf6fb;
+      --muted: #9db6c4;
+      --soft: #6f8a9a;
+      --line: rgba(200,230,245,.14);
+      --accent: #5fe3ff;
+      --accent-ink: #03121c;
+      --green-glow: rgba(30,140,170,.19);
+      --gold-glow: rgba(95,227,255,.13);
+      --max: 1160px;
+      --serif: Georgia, "Times New Roman", serif;
+      --sans: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background:
+        radial-gradient(ellipse at 78% 2%, var(--gold-glow), transparent 27rem),
+        radial-gradient(ellipse at 8% 28%, var(--green-glow), transparent 34rem),
+        radial-gradient(ellipse at 92% 62%, rgba(20,110,140,.13), transparent 32rem),
+        linear-gradient(160deg, #040912 0%, #07162a 50%, #050c18 100%);
+      background-attachment: fixed;
+      color: var(--text); font-family: var(--sans); line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      position: relative; isolation: isolate;
+    }
+    body::before {
+      content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+      opacity: .20;
+      background-image:
+        linear-gradient(rgba(160,220,240,.035) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(160,220,240,.035) 1px, transparent 1px);
+      background-size: 72px 72px;
+      mask-image: linear-gradient(to bottom, black, transparent 82%);
+    }
+    body::after {
+      content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+      opacity: .11;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.22'/%3E%3C/svg%3E");
+    }
+    a { color: inherit; text-decoration: none; }
+    a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+    .wrap { width: min(var(--max), calc(100% - 48px)); margin: 0 auto; }
+    .topbar {
+      height: 82px; display: flex; align-items: center; justify-content: space-between;
+      border-bottom: 1px solid var(--line);
+    }
+    .brand { display: inline-flex; align-items: center; gap: 12px; min-width: 0; }
+    .brand-mark {
+      width: 34px; height: 34px; flex: 0 0 34px; display: grid; place-items: center;
+      border: 1px solid rgba(95,227,255,.48); border-radius: 11px;
+      background: linear-gradient(145deg, rgba(95,227,255,.16), rgba(30,140,170,.09));
+      box-shadow: 0 6px 24px rgba(0,0,0,.16), inset 0 1px rgba(255,255,255,.08);
+    }
+    .brand-mark svg { width: 23px; height: 23px; display: block; }
+    .wordmark { font-size: 11px; font-weight: 700; letter-spacing: .105em; text-transform: uppercase; white-space: nowrap; }
+    .wordmark span { color: var(--accent); }
+    .wordmark span { color: var(--accent); }
+    nav { display: flex; gap: 30px; align-items: center; }
+    nav a { color: var(--muted); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; transition: color .2s; }
+    nav a:hover { color: var(--text); }
+    .nav-cta { border: 1px solid var(--line); border-radius: 99px; padding: 10px 16px; color: var(--text); }
+    .hero { padding: 112px 0 104px; display: grid; grid-template-columns: 1.15fr .85fr; gap: 60px; align-items: center; }
+    .eyebrow { display: flex; align-items: center; gap: 12px; color: var(--accent); font-size: 11px; letter-spacing: .2em; text-transform: uppercase; font-weight: 700; }
+    .eyebrow:before { content: ""; width: 30px; height: 1px; background: var(--accent); }
+    h1 { margin: 24px 0 24px; max-width: 800px; font-size: clamp(54px, 7.2vw, 96px); line-height: .99; letter-spacing: -.065em; font-weight: 560; }
+    h1 em { color: var(--accent); font-family: var(--serif); font-weight: 400; }
+    .hero-copy { max-width: 620px; color: #a9c0cc; font-size: 17px; line-height: 1.8; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 34px; }
+    .button { display: inline-flex; align-items: center; justify-content: center; gap: 12px; border-radius: 99px; padding: 14px 20px; font-size: 12px; letter-spacing: .04em; font-weight: 700; transition: transform .2s, background .2s, border-color .2s; }
+    .button:hover { transform: translateY(-2px); }
+    .button-primary { background: var(--accent); color: var(--accent-ink); }
+    .button-secondary { border: 1px solid var(--line); color: var(--text); }
+    .hero-aside { border-left: 1px solid var(--line); padding: 8px 0 8px 28px; }
+    .aside-label { color: var(--soft); text-transform: uppercase; font-size: 10px; letter-spacing: .18em; margin-bottom: 14px; }
+    .aside-value { font-family: var(--serif); font-size: 25px; line-height: 1.3; margin-bottom: 28px; }
+    .availability { display: inline-flex; gap: 9px; align-items: center; color: var(--muted); font-size: 12px; }
+    .availability:before { content: ""; width: 7px; height: 7px; background: var(--accent); border-radius: 50%; box-shadow: 0 0 0 5px rgba(95,227,255,.1); }
+    .section { padding: 92px 0; border-top: 1px solid var(--line); }
+    .section-head { display: grid; grid-template-columns: .55fr 1.45fr; gap: 40px; margin-bottom: 48px; }
+    .section-kicker { color: var(--accent); font-size: 11px; letter-spacing: .18em; text-transform: uppercase; font-weight: 700; padding-top: 10px; }
+    h2 { margin: 0; font-size: clamp(34px, 4vw, 52px); line-height: 1.08; letter-spacing: -.045em; font-weight: 520; max-width: 760px; }
+    .section-intro { color: var(--muted); max-width: 660px; margin: 18px 0 0; font-size: 15px; }
+    .services { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); }
+    .service { background: linear-gradient(145deg, rgba(13,32,50,.92), rgba(7,17,29,.94)); padding: 30px 28px 34px; min-height: 220px; }
+    .number { color: var(--accent); font-family: var(--serif); font-size: 18px; }
+    h3 { margin: 22px 0 10px; font-size: 19px; font-weight: 550; letter-spacing: -.02em; }
+    .service p, .project p, .timeline p, .credential p { color: var(--muted); font-size: 13px; line-height: 1.8; margin: 0; }
+    .projects { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    .project { border: 1px solid var(--line); background: linear-gradient(145deg, rgba(15,38,58,.84), rgba(7,17,29,.78)); padding: 28px; min-height: 245px; display: flex; flex-direction: column; box-shadow: 0 18px 48px rgba(0,0,0,.10); transition: transform .22s, border-color .22s, background .22s; }
+    .project:hover { transform: translateY(-4px); border-color: rgba(95,227,255,.42); background: linear-gradient(145deg, rgba(18,46,68,.92), rgba(8,20,34,.86)); }
+    .project-top { display: flex; justify-content: space-between; gap: 20px; align-items: center; }
+    .tag { color: var(--accent); font-size: 10px; letter-spacing: .14em; text-transform: uppercase; }
+    .project h3 { font-size: 23px; margin: 25px 0 10px; }
+    .project p { max-width: 470px; }
+    .project-link { margin-top: auto; padding-top: 24px; display: inline-flex; align-items: center; gap: 9px; font-size: 11px; letter-spacing: .1em; text-transform: uppercase; font-weight: 700; color: var(--accent); }
+    .project-link span { transition: transform .2s; }
+    .project-link:hover span { transform: translate(3px,-3px); }
+    .experience-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .timeline { border-top: 1px solid var(--line); padding: 24px 0 28px; }
+    .timeline-meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; color: var(--soft); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; }
+    .timeline h3 { margin: 14px 0 8px; font-size: 21px; }
+    .timeline p { max-width: 500px; }
+    .credentials { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .credential { border: 1px solid var(--line); padding: 24px; background: linear-gradient(145deg, rgba(13,34,52,.72), rgba(7,17,29,.62)); }
+    .credential h3 { margin: 0 0 8px; font-size: 17px; }
+    .languages { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
+    .language { border: 1px solid var(--line); border-radius: 99px; padding: 9px 15px; color: #cfe6ef; font-size: 12px; }
+    .closing { padding: 100px 0 110px; border-top: 1px solid var(--line); background: radial-gradient(ellipse at 82% 55%, rgba(95,227,255,.09), transparent 35rem); }
+    .closing-inner { display: flex; align-items: end; justify-content: space-between; gap: 40px; }
+    .closing h2 { max-width: 700px; font-size: clamp(40px, 5.6vw, 72px); }
+    .closing p { color: var(--muted); max-width: 420px; font-size: 14px; margin: 20px 0 0; }
+    footer { border-top: 1px solid var(--line); padding: 24px 0 30px; color: var(--soft); font-size: 11px; display: flex; justify-content: space-between; gap: 20px; }
+    .mobile-note { display: none; }
+    @media (max-width: 800px) {
+      .hero { grid-template-columns: 1fr; gap: 44px; padding: 84px 0 76px; }
+      .hero-aside { border-left: 0; border-top: 1px solid var(--line); padding: 22px 0 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10px 24px; }
+      .aside-value { margin-bottom: 8px; }
+      .section { padding: 72px 0; }
+      .section-head { grid-template-columns: 1fr; gap: 14px; margin-bottom: 34px; }
+      .services { grid-template-columns: 1fr; }
+      .service { min-height: auto; }
+      .credentials { grid-template-columns: 1fr; }
+      .closing-inner { display: block; }
+      .closing-inner .button { margin-top: 28px; }
+    }
+    @media (max-width: 560px) {
+      .wrap { width: min(var(--max), calc(100% - 36px)); }
+      .topbar { height: 70px; }
+      .brand { gap: 8px; }
+      .brand-mark { width: 30px; height: 30px; flex-basis: 30px; border-radius: 9px; }
+      .wordmark { font-size: 9px; letter-spacing: .055em; }
+      nav { gap: 14px; }
+      nav a:not(.nav-cta) { display: none; }
+      .hero { padding: 70px 0 64px; }
+      h1 { font-size: clamp(48px, 15vw, 70px); }
+      .hero-copy { font-size: 15px; }
+      .projects, .experience-grid { grid-template-columns: 1fr; }
+      .project { min-height: 225px; }
+      .hero-aside { grid-template-columns: 1fr; }
+      footer { flex-direction: column; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
+    }
+
+    .brand-mark { width: 42px !important; height: 42px !important; flex-basis: 42px !important; border: 0 !important; background: none !important; border-radius: 50% !important; box-shadow: 0 0 22px rgba(95,227,255,.28) !important; }
+    .brand-mark svg { width: 42px !important; height: 42px !important; }
+    #net { position: fixed; inset: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none; }
+    .hero-side { display: grid; gap: 30px; justify-items: center; }
+    .emblem { width: min(100%, 340px); height: auto; filter: drop-shadow(0 0 26px rgba(95,227,255,.28)) drop-shadow(0 20px 40px rgba(0,0,0,.5)); animation: float 8s ease-in-out infinite; }
+    .emblem .spin { transform-origin: 200px 200px; animation: spin 90s linear infinite; }
+    .hero-side .hero-aside { width: 100%; }
+    .fmark { width: 22px; height: 22px; vertical-align: -6px; margin-right: 10px; }
+    h1 em { background: linear-gradient(100deg, #f4fbff, #5fe3ff 60%, #1fb5dd); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .project, .service, .credential { backdrop-filter: blur(6px); }
+    .project:hover { box-shadow: 0 18px 60px rgba(30,170,210,.16); }
+    .section { position: relative; }
+    .section:before { content: ""; position: absolute; top: -1px; left: 0; width: 140px; height: 1px; background: linear-gradient(90deg, #5fe3ff, transparent); }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @keyframes float { 50% { transform: translateY(-8px); } }
+    @media (max-width: 800px) { .emblem { width: min(78%, 280px); } }
+    @media (prefers-reduced-motion: reduce) { .emblem, .emblem .spin { animation: none; } }
+  </style>
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<linearGradient id="gSil" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4fbff"/><stop offset=".4" stop-color="#9fb8c8"/><stop offset=".7" stop-color="#e3f1f8"/><stop offset="1" stop-color="#6d8a9c"/></linearGradient>
+<linearGradient id="gLet" x1=".1" y1="0" x2=".9" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".4" stop-color="#d9f2ff"/><stop offset="1" stop-color="#37cdf5"/></linearGradient>
+<radialGradient id="gDisc" cx="50%" cy="45%" r="60%"><stop offset="0" stop-color="#0d2c44"/><stop offset="1" stop-color="#050f1b"/></radialGradient>
+<g id="skg" transform="translate(102.4 232.6) scale(0.0768)"><path d="M413 92Q315 92 234 63Q152 34 102 -22Q52 -79 47 -162Q45 -196 58 -237Q71 -278 94 -318Q118 -359 150 -392Q183 -424 220 -441Q223 -443 230 -444Q236 -445 239 -445Q245 -445 245 -442Q245 -437 230 -426Q188 -393 161 -350Q133 -307 119 -258Q105 -209 105 -159Q105 -100 130 -58Q156 -15 199 12Q242 40 297 53Q352 66 412 66Q479 66 544 51Q610 36 664 8Q747 -36 796 -101Q844 -166 844 -230Q844 -264 830 -295Q815 -326 783 -351Q759 -370 724 -387Q690 -404 652 -420Q613 -436 576 -452Q539 -469 511 -488Q471 -515 452 -546Q434 -577 434 -608Q434 -645 456 -680Q477 -715 514 -744Q552 -772 599 -788Q640 -802 688 -810Q737 -818 784 -818Q823 -818 858 -812Q894 -807 921 -793Q955 -777 973 -750Q991 -724 991 -695Q991 -655 955 -625Q942 -615 926 -606Q910 -598 888 -592Q884 -591 879 -591Q867 -591 867 -598Q867 -602 874 -606Q880 -611 893 -612Q923 -616 938 -635Q954 -654 954 -679Q954 -705 936 -730Q919 -756 883 -774Q847 -791 791 -791Q759 -791 720 -784Q682 -777 637 -761Q582 -742 546 -705Q509 -668 509 -626Q509 -600 526 -574Q544 -547 583 -523Q616 -503 658 -484Q700 -464 743 -444Q786 -425 821 -403Q876 -369 900 -330Q924 -291 924 -250Q924 -202 896 -154Q867 -105 821 -62Q775 -20 720 13Q656 51 576 72Q495 92 413 92Z"/><path d="M2056 185Q1986 185 1920 142Q1855 98 1809 -3Q1789 -48 1776 -94Q1764 -140 1758 -180Q1752 -220 1752 -246Q1752 -278 1759 -282Q1778 -280 1822 -298Q1867 -316 1928 -351Q1990 -386 2062 -436Q2133 -485 2206 -547Q2278 -609 2345 -681Q2412 -753 2463 -832Q2470 -843 2474 -848Q2478 -853 2482 -853Q2487 -853 2491 -848Q2495 -844 2495 -839Q2495 -831 2488 -820Q2440 -740 2374 -664Q2309 -587 2235 -520Q2161 -453 2086 -399Q2011 -345 1943 -309Q1875 -273 1823 -260Q1820 -262 1820 -250Q1820 -233 1827 -196Q1834 -158 1848 -110Q1863 -63 1884 -14Q1922 75 1974 108Q2025 142 2080 142Q2115 142 2152 128Q2189 114 2220 90Q2251 65 2268 32Q2274 22 2277 22Q2284 22 2284 30Q2284 33 2282 36Q2281 40 2276 51Q2262 79 2230 110Q2197 142 2152 164Q2108 185 2056 185ZM1207 172Q1139 172 1076 154Q1012 135 962 99Q911 63 882 11Q852 -41 852 -107Q852 -155 866 -192Q881 -230 902 -255Q924 -280 946 -293Q967 -306 981 -306Q991 -306 991 -300Q991 -295 986 -292Q963 -280 939 -257Q915 -234 899 -197Q883 -160 883 -105Q883 -45 908 -2Q934 40 976 67Q1017 94 1065 106Q1113 119 1157 119Q1255 119 1340 81Q1425 43 1496 -20Q1566 -84 1620 -162Q1674 -240 1709 -320Q1722 -349 1740 -390Q1758 -430 1779 -476Q1800 -522 1820 -566Q1840 -610 1856 -646Q1873 -681 1883 -700Q1816 -692 1738 -686Q1661 -679 1591 -659Q1513 -637 1464 -595Q1414 -553 1390 -504Q1367 -455 1367 -412Q1367 -360 1393 -326Q1419 -293 1468 -293Q1505 -293 1534 -314Q1563 -336 1580 -370Q1597 -405 1597 -444Q1597 -460 1594 -471Q1591 -482 1591 -488Q1591 -495 1596 -495Q1603 -495 1609 -483Q1619 -460 1619 -438Q1619 -391 1596 -354Q1573 -316 1537 -294Q1501 -272 1461 -272Q1414 -272 1380 -294Q1345 -317 1326 -354Q1307 -391 1307 -434Q1307 -483 1334 -534Q1361 -584 1421 -626Q1481 -667 1579 -689Q1661 -707 1746 -712Q1831 -718 1896 -724Q1931 -778 1953 -792Q1975 -807 1993 -807Q2011 -807 2022 -797Q2032 -787 2032 -773Q2032 -753 2004 -730Q1977 -708 1912 -701Q1880 -642 1853 -570Q1826 -497 1799 -418Q1772 -339 1740 -261Q1686 -131 1612 -34Q1538 64 1438 118Q1338 172 1207 172ZM1931 -726Q1956 -728 1979 -740Q2002 -753 2002 -768Q2002 -778 1992 -778Q1983 -778 1967 -766Q1951 -755 1931 -726Z"/></g></defs></svg>
+  <canvas id="net" aria-hidden="true"></canvas>
+  <header class="wrap topbar">
+    <a class="brand" href="#top" aria-label="Sammy Meskwet Kipyegon home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 400 400" aria-hidden="true"><circle cx="200" cy="200" r="190" fill="#06121f" stroke="url(#gSil)" stroke-width="22"/><circle cx="200" cy="200" r="150" fill="none" stroke="#5fe3ff" stroke-width="8" stroke-dasharray="3 14" opacity=".8"/><g transform="translate(200 200) scale(1.32) translate(-200 -207)" fill="url(#gLet)" stroke="url(#gLet)" stroke-width="5" stroke-linejoin="round"><use href="#skg"/></g></svg>
+      </span>
+      <span class="wordmark">SAMMY MESKWET KIPYEGON<span>.</span></span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#expertise">Expertise</a>
+      <a href="#work">Selected work</a>
+      <a href="#background">Background</a>
+      <a class="nav-cta" href="#contact">Get in touch</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="wrap hero">
+      <div>
+        <div class="eyebrow">AI data · language · evaluation</div>
+        <h1>Making data<br>work <em>smarter.</em></h1>
+        <p class="hero-copy">I’m Sammy Meskwet Kipyegon, an AI data and language specialist working across data annotation, LLM response evaluation, transcription and multilingual content assessment. I bring a careful, evidence-led approach shaped by hands-on project work and a background in Medical Laboratory Science.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#work">Explore selected work <span aria-hidden="true">↗</span></a>
+          <a class="button button-secondary" href="#background">Professional background</a>
+        </div>
+      </div>
+      <div class="hero-side">
+        <svg class="emblem" viewBox="0 0 400 400" role="img" aria-label="SK monogram emblem">
+<circle cx="200" cy="200" r="196" fill="url(#gDisc)" stroke="url(#gSil)" stroke-width="3"/>
+<g class="spin"><path d="M388.0 200.0L379.0 200.0M387.7 209.8L383.7 209.6M387.0 219.7L383.0 219.2M385.7 229.4L381.7 228.8M383.9 239.1L380.0 238.3M381.6 248.7L372.9 246.3M378.8 258.1L375.0 256.9M375.5 267.4L371.8 265.9M371.7 276.5L368.1 274.8M367.5 285.4L363.9 283.5M362.8 294.0L355.0 289.5M357.7 302.4L354.3 300.2M352.1 310.5L348.9 308.2M346.1 318.3L343.0 315.8M339.7 325.8L336.7 323.1M332.9 332.9L326.6 326.6M325.8 339.7L323.1 336.7M318.3 346.1L315.8 343.0M310.5 352.1L308.2 348.9M302.4 357.7L300.2 354.3M294.0 362.8L289.5 355.0M285.4 367.5L283.5 363.9M276.5 371.7L274.8 368.1M267.4 375.5L265.9 371.8M258.1 378.8L256.9 375.0M248.7 381.6L246.3 372.9M239.1 383.9L238.3 380.0M229.4 385.7L228.8 381.7M219.7 387.0L219.2 383.0M209.8 387.7L209.6 383.7M200.0 388.0L200.0 379.0M190.2 387.7L190.4 383.7M180.3 387.0L180.8 383.0M170.6 385.7L171.2 381.7M160.9 383.9L161.7 380.0M151.3 381.6L153.7 372.9M141.9 378.8L143.1 375.0M132.6 375.5L134.1 371.8M123.5 371.7L125.2 368.1M114.6 367.5L116.5 363.9M106.0 362.8L110.5 355.0M97.6 357.7L99.8 354.3M89.5 352.1L91.8 348.9M81.7 346.1L84.2 343.0M74.2 339.7L76.9 336.7M67.1 332.9L73.4 326.6M60.3 325.8L63.3 323.1M53.9 318.3L57.0 315.8M47.9 310.5L51.1 308.2M42.3 302.4L45.7 300.2M37.2 294.0L45.0 289.5M32.5 285.4L36.1 283.5M28.3 276.5L31.9 274.8M24.5 267.4L28.2 265.9M21.2 258.1L25.0 256.9M18.4 248.7L27.1 246.3M16.1 239.1L20.0 238.3M14.3 229.4L18.3 228.8M13.0 219.7L17.0 219.2M12.3 209.8L16.3 209.6M12.0 200.0L21.0 200.0M12.3 190.2L16.3 190.4M13.0 180.3L17.0 180.8M14.3 170.6L18.3 171.2M16.1 160.9L20.0 161.7M18.4 151.3L27.1 153.7M21.2 141.9L25.0 143.1M24.5 132.6L28.2 134.1M28.3 123.5L31.9 125.2M32.5 114.6L36.1 116.5M37.2 106.0L45.0 110.5M42.3 97.6L45.7 99.8M47.9 89.5L51.1 91.8M53.9 81.7L57.0 84.2M60.3 74.2L63.3 76.9M67.1 67.1L73.4 73.4M74.2 60.3L76.9 63.3M81.7 53.9L84.2 57.0M89.5 47.9L91.8 51.1M97.6 42.3L99.8 45.7M106.0 37.2L110.5 45.0M114.6 32.5L116.5 36.1M123.5 28.3L125.2 31.9M132.6 24.5L134.1 28.2M141.9 21.2L143.1 25.0M151.3 18.4L153.7 27.1M160.9 16.1L161.7 20.0M170.6 14.3L171.2 18.3M180.3 13.0L180.8 17.0M190.2 12.3L190.4 16.3M200.0 12.0L200.0 21.0M209.8 12.3L209.6 16.3M219.7 13.0L219.2 17.0M229.4 14.3L228.8 18.3M239.1 16.1L238.3 20.0M248.7 18.4L246.3 27.1M258.1 21.2L256.9 25.0M267.4 24.5L265.9 28.2M276.5 28.3L274.8 31.9M285.4 32.5L283.5 36.1M294.0 37.2L289.5 45.0M302.4 42.3L300.2 45.7M310.5 47.9L308.2 51.1M318.3 53.9L315.8 57.0M325.8 60.3L323.1 63.3M332.9 67.1L326.6 73.4M339.7 74.2L336.7 76.9M346.1 81.7L343.0 84.2M352.1 89.5L348.9 91.8M357.7 97.6L354.3 99.8M362.8 106.0L355.0 110.5M367.5 114.6L363.9 116.5M371.7 123.5L368.1 125.2M375.5 132.6L371.8 134.1M378.8 141.9L375.0 143.1M381.6 151.3L372.9 153.7M383.9 160.9L380.0 161.7M385.7 170.6L381.7 171.2M387.0 180.3L383.0 180.8M387.7 190.2L383.7 190.4" stroke="#bfe9ff" stroke-width="1.2" opacity=".6" fill="none"/></g>
+<circle cx="200" cy="200" r="118" fill="#06121f" stroke="url(#gSil)" stroke-width="2.5"/>
+<circle cx="200" cy="200" r="112" fill="none" stroke="#2fd0f5" stroke-opacity=".5"/>
+<path d="M350.0 200.0 L354.1 205.4 L357.1 211.0 L358.1 216.6 L356.8 222.0 L353.4 227.1 L348.6 231.6 L343.1 235.7 L338.2 239.6 L334.5 243.7 L332.6 248.3 L332.5 253.5 L333.7 259.5 L335.4 266.0 L336.7 272.7 L336.7 278.9 L334.8 284.3 L331.1 288.4 L325.6 291.3 L319.2 293.1 L312.5 294.4 L306.5 295.9 L301.6 298.1 L298.1 301.6 L295.9 306.5 L294.4 312.5 L293.1 319.2 L291.3 325.6 L288.4 331.1 L284.3 334.8 L278.9 336.7 L272.7 336.7 L266.0 335.4 L259.5 333.7 L253.5 332.5 L248.3 332.6 L243.7 334.5 L239.6 338.2 L235.7 343.1 L231.6 348.6 L227.1 353.4 L222.0 356.8 L216.6 358.1 L211.0 357.1 L205.4 354.1 L200.0 350.0 L194.9 345.7 L190.1 342.2 L185.3 340.3 L180.3 340.3 L175.0 342.0 L169.2 344.9 L163.1 348.0 L156.9 350.2 L151.0 350.8 L145.7 349.3 L141.2 345.7 L137.5 340.4 L134.5 334.3 L131.8 328.2 L128.9 323.2 L125.3 319.6 L120.6 317.6 L114.9 317.1 L108.4 317.2 L101.6 317.3 L95.2 316.4 L89.7 314.2 L85.8 310.3 L83.6 304.8 L82.7 298.4 L82.8 291.6 L82.9 285.1 L82.4 279.4 L80.4 274.7 L76.8 271.1 L71.8 268.2 L65.7 265.5 L59.6 262.5 L54.3 258.8 L50.7 254.3 L49.2 249.0 L49.8 243.1 L52.0 236.9 L55.1 230.8 L58.0 225.0 L59.7 219.7 L59.7 214.7 L57.8 209.9 L54.3 205.1 L50.0 200.0 L45.9 194.6 L42.9 189.0 L41.9 183.4 L43.2 178.0 L46.6 172.9 L51.4 168.4 L56.9 164.3 L61.8 160.4 L65.5 156.3 L67.4 151.7 L67.5 146.5 L66.3 140.5 L64.6 134.0 L63.3 127.3 L63.3 121.1 L65.2 115.7 L68.9 111.6 L74.4 108.7 L80.8 106.9 L87.5 105.6 L93.5 104.1 L98.4 101.9 L101.9 98.4 L104.1 93.5 L105.6 87.5 L106.9 80.8 L108.7 74.4 L111.6 68.9 L115.7 65.2 L121.1 63.3 L127.3 63.3 L134.0 64.6 L140.5 66.3 L146.5 67.5 L151.7 67.4 L156.3 65.5 L160.4 61.8 L164.3 56.9 L168.4 51.4 L172.9 46.6 L178.0 43.2 L183.4 41.9 L189.0 42.9 L194.6 45.9 L200.0 50.0 L205.1 54.3 L209.9 57.8 L214.7 59.7 L219.7 59.7 L225.0 58.0 L230.8 55.1 L236.9 52.0 L243.1 49.8 L249.0 49.2 L254.3 50.7 L258.8 54.3 L262.5 59.6 L265.5 65.7 L268.2 71.8 L271.1 76.8 L274.7 80.4 L279.4 82.4 L285.1 82.9 L291.6 82.8 L298.4 82.7 L304.8 83.6 L310.3 85.8 L314.2 89.7 L316.4 95.2 L317.3 101.6 L317.2 108.4 L317.1 114.9 L317.6 120.6 L319.6 125.3 L323.2 128.9 L328.2 131.8 L334.3 134.5 L340.4 137.5 L345.7 141.2 L349.3 145.7 L350.8 151.0 L350.2 156.9 L348.0 163.1 L344.9 169.2 L342.0 175.0 L340.3 180.3 L340.3 185.3 L342.2 190.1 L345.7 194.9 L350.0 200.0" fill="none" stroke="#5fe3ff" stroke-width="2"/><path d="M350.0 200.0 L345.7 205.1 L342.2 209.9 L340.3 214.7 L340.3 219.7 L342.0 225.0 L344.9 230.8 L348.0 236.9 L350.2 243.1 L350.8 249.0 L349.3 254.3 L345.7 258.8 L340.4 262.5 L334.3 265.5 L328.2 268.2 L323.2 271.1 L319.6 274.7 L317.6 279.4 L317.1 285.1 L317.2 291.6 L317.3 298.4 L316.4 304.8 L314.2 310.3 L310.3 314.2 L304.8 316.4 L298.4 317.3 L291.6 317.2 L285.1 317.1 L279.4 317.6 L274.7 319.6 L271.1 323.2 L268.2 328.2 L265.5 334.3 L262.5 340.4 L258.8 345.7 L254.3 349.3 L249.0 350.8 L243.1 350.2 L236.9 348.0 L230.8 344.9 L225.0 342.0 L219.7 340.3 L214.7 340.3 L209.9 342.2 L205.1 345.7 L200.0 350.0 L194.6 354.1 L189.0 357.1 L183.4 358.1 L178.0 356.8 L172.9 353.4 L168.4 348.6 L164.3 343.1 L160.4 338.2 L156.3 334.5 L151.7 332.6 L146.5 332.5 L140.5 333.7 L134.0 335.4 L127.3 336.7 L121.1 336.7 L115.7 334.8 L111.6 331.1 L108.7 325.6 L106.9 319.2 L105.6 312.5 L104.1 306.5 L101.9 301.6 L98.4 298.1 L93.5 295.9 L87.5 294.4 L80.8 293.1 L74.4 291.3 L68.9 288.4 L65.2 284.3 L63.3 278.9 L63.3 272.7 L64.6 266.0 L66.3 259.5 L67.5 253.5 L67.4 248.3 L65.5 243.7 L61.8 239.6 L56.9 235.7 L51.4 231.6 L46.6 227.1 L43.2 222.0 L41.9 216.6 L42.9 211.0 L45.9 205.4 L50.0 200.0 L54.3 194.9 L57.8 190.1 L59.7 185.3 L59.7 180.3 L58.0 175.0 L55.1 169.2 L52.0 163.1 L49.8 156.9 L49.2 151.0 L50.7 145.7 L54.3 141.2 L59.6 137.5 L65.7 134.5 L71.8 131.8 L76.8 128.9 L80.4 125.3 L82.4 120.6 L82.9 114.9 L82.8 108.4 L82.7 101.6 L83.6 95.2 L85.8 89.7 L89.7 85.8 L95.2 83.6 L101.6 82.7 L108.4 82.8 L114.9 82.9 L120.6 82.4 L125.3 80.4 L128.9 76.8 L131.8 71.8 L134.5 65.7 L137.5 59.6 L141.2 54.3 L145.7 50.7 L151.0 49.2 L156.9 49.8 L163.1 52.0 L169.2 55.1 L175.0 58.0 L180.3 59.7 L185.3 59.7 L190.1 57.8 L194.9 54.3 L200.0 50.0 L205.4 45.9 L211.0 42.9 L216.6 41.9 L222.0 43.2 L227.1 46.6 L231.6 51.4 L235.7 56.9 L239.6 61.8 L243.7 65.5 L248.3 67.4 L253.5 67.5 L259.5 66.3 L266.0 64.6 L272.7 63.3 L278.9 63.3 L284.3 65.2 L288.4 68.9 L291.3 74.4 L293.1 80.8 L294.4 87.5 L295.9 93.5 L298.1 98.4 L301.6 101.9 L306.5 104.1 L312.5 105.6 L319.2 106.9 L325.6 108.7 L331.1 111.6 L334.8 115.7 L336.7 121.1 L336.7 127.3 L335.4 134.0 L333.7 140.5 L332.5 146.5 L332.6 151.7 L334.5 156.3 L338.2 160.4 L343.1 164.3 L348.6 168.4 L353.4 172.9 L356.8 178.0 L358.1 183.4 L357.1 189.0 L354.1 194.6 L350.0 200.0" fill="none" stroke="#d6efff" stroke-width="1.5" opacity=".75"/>
+<path d="M358.0 217.8L340.1 215.8M333.1 246.6L350.1 252.5M334.6 284.6L319.4 275.0M299.7 299.7L312.4 312.4M284.6 334.6L275.0 319.4M246.6 333.1L252.5 350.1M217.8 358.0L215.8 340.1M215.8 59.9L217.8 42.0M252.5 49.9L246.6 66.9M275.0 80.6L284.6 65.4M312.4 87.6L299.7 100.3M319.4 125.0L334.6 115.4M350.1 147.5L333.1 153.4M340.1 184.2L358.0 182.2" stroke="#7fe9ff" stroke-width="1.1" opacity=".75"/><path d="M184.2 340.1L185.6 328.2L179.9 321.3M153.4 333.1L157.4 321.8L165.5 318.1M125.0 319.4L129.2 312.6L126.9 303.9M100.3 299.7L112.3 287.7L121.0 287.7M80.6 275.0L87.4 270.8L89.1 261.8M66.9 246.6L78.2 242.6L86.2 246.6M59.9 215.8L67.8 214.9L74.7 220.8M59.9 184.2L76.8 186.1L83.6 180.7M66.9 153.4L78.2 157.4L81.9 165.5M80.6 125.0L95.0 134.0L96.9 142.5M100.3 100.3L112.3 112.3L112.3 121.0M125.0 80.6L129.2 87.4L126.9 96.1M153.4 66.9L156.1 74.5L151.8 82.5M184.2 59.9L186.1 76.8L180.7 83.6" stroke="#6fe4ff" stroke-width="1.3" fill="none"/><g fill="#e8fbff"><circle cx="179.9" cy="321.3" r="2.6"/><circle cx="165.5" cy="318.1" r="2.6"/><circle cx="126.9" cy="303.9" r="2.6"/><circle cx="121.0" cy="287.7" r="2.6"/><circle cx="89.1" cy="261.8" r="2.6"/><circle cx="86.2" cy="246.6" r="2.6"/><circle cx="74.7" cy="220.8" r="2.6"/><circle cx="83.6" cy="180.7" r="2.6"/><circle cx="81.9" cy="165.5" r="2.6"/><circle cx="96.9" cy="142.5" r="2.6"/><circle cx="112.3" cy="121.0" r="2.6"/><circle cx="126.9" cy="96.1" r="2.6"/><circle cx="151.8" cy="82.5" r="2.6"/><circle cx="180.7" cy="83.6" r="2.6"/></g>
+<g fill="url(#gLet)" stroke="url(#gLet)" stroke-width="3" stroke-linejoin="round"><use href="#skg"/></g></svg>
+      <aside class="hero-aside" aria-label="Professional focus">
+        <div>
+          <div class="aside-label">Primary focus</div>
+          <div class="aside-value">AI data quality<br>& language evaluation</div>
+        </div>
+        <div>
+          <div class="aside-label">Languages</div>
+          <div class="aside-value">English · Kiswahili<br>· Kalenjin</div>
+          <div class="availability">Open to relevant remote projects</div>
+        </div>
+      </aside>
+      </div>
+    </section>
+
+    <section class="section" id="expertise">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="section-kicker">01 / Expertise</div>
+          <div>
+            <h2>Careful work at the intersection of people, language and AI.</h2>
+            <p class="section-intro">I support the development and improvement of AI systems through structured annotation, human evaluation and language-focused quality checks. My approach is grounded in consistency, context and attention to detail.</p>
+          </div>
+        </div>
+        <div class="services">
+          <article class="service">
+            <div class="number">01</div>
+            <h3>AI data annotation</h3>
+            <p>Image labelling, visual-data categorisation and structured annotation to help create consistent, useful datasets for machine-learning workflows.</p>
+          </article>
+          <article class="service">
+            <div class="number">02</div>
+            <h3>LLM evaluation</h3>
+            <p>Reviewing AI-generated responses for relevance, accuracy, instruction-following and overall quality, with clear attention to context and evaluation criteria.</p>
+          </article>
+          <article class="service">
+            <div class="number">03</div>
+            <h3>Language & transcription</h3>
+            <p>Multilingual content assessment and transcription-related work across English, Kiswahili and Kalenjin, with sensitivity to meaning and language variation.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="work">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="section-kicker">02 / Selected work</div>
+          <div>
+            <h2>Practical examples, not just a list of skills.</h2>
+            <p class="section-intro">Explore selected project repositories covering annotation, transcription and localisation. These links open the project repositories so the underlying work and structure can be inspected.</p>
+          </div>
+        </div>
+        <div class="projects">
+          <article class="project">
+            <div class="project-top"><span class="tag">Image annotation</span><span class="number">01</span></div>
+            <h3>English Image Annotation</h3>
+            <p>Examples and supporting material related to image annotation, labelling and visual-data categorisation for AI training workflows.</p>
+            <a class="project-link" href="https://github.com/Lazischemes/english-image-annotation-portfolio" target="_blank" rel="noopener noreferrer">View project repository <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="project">
+            <div class="project-top"><span class="tag">Audio & transcription</span><span class="number">02</span></div>
+            <h3>Transcription & Audio Annotation</h3>
+            <p>A dedicated portfolio area for audio annotation and transcription work, demonstrating careful listening, language handling and structured outputs.</p>
+            <a class="project-link" href="https://github.com/Lazischemes/transcription-audio-annotation-portfolio" target="_blank" rel="noopener noreferrer">View project repository <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="project">
+            <div class="project-top"><span class="tag">Localisation</span><span class="number">03</span></div>
+            <h3>English–Swahili Localisation</h3>
+            <p>Language-focused work centred on meaning, clarity and natural expression across English and Kiswahili.</p>
+            <a class="project-link" href="https://github.com/Lazischemes/english-swahili-localization-portfolio" target="_blank" rel="noopener noreferrer">View project repository <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="project">
+            <div class="project-top"><span class="tag">AI data projects</span><span class="number">04</span></div>
+            <h3>AI Data Annotation</h3>
+            <p>A broader project space for AI data annotation and evaluation examples, bringing together structured work and quality-focused processes.</p>
+            <a class="project-link" href="https://github.com/Lazischemes/ai-data-annotation-portfolio" target="_blank" rel="noopener noreferrer">View project repository <span aria-hidden="true">↗</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="background">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="section-kicker">03 / Experience</div>
+          <div>
+            <h2>Experience shaped by precision and practical delivery.</h2>
+            <p class="section-intro">Alongside AI data projects, my scientific training has strengthened the discipline I bring to quality-sensitive work: following defined procedures, observing carefully and treating details responsibly.</p>
+          </div>
+        </div>
+        <div class="experience-grid">
+          <article class="timeline">
+            <div class="timeline-meta"><span>July 2023 – August 2026</span><span>AI data & language projects</span></div>
+            <h3>OneForma</h3>
+            <p>Worked on data annotation, LLM response evaluation, multilingual content assessment and data-quality validation across AI and language projects.</p>
+          </article>
+          <article class="timeline">
+            <div class="timeline-meta"><span>2022</span><span>AI training data</span></div>
+            <h3>Remotasks</h3>
+            <p>Worked on image annotation, bounding boxes, image labelling and visual-data categorisation to support AI training datasets.</p>
+          </article>
+          <article class="timeline">
+            <div class="timeline-meta"><span>Professional experience</span><span>Medical laboratory science</span></div>
+            <h3>KEMRI</h3>
+            <p>Laboratory experience within a research-focused environment, complementing my technical work with a foundation in scientific practice and attention to procedure.</p>
+          </article>
+          <article class="timeline">
+            <div class="timeline-meta"><span>Client projects</span><span>Photography & video</span></div>
+            <h3>Photography & visual content</h3>
+            <p>Created photography and video content for clients, including capturing images, editing photographs, producing videos and delivering finished work.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="credentials">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="section-kicker">04 / Credentials</div>
+          <div>
+            <h2>A scientific foundation, with a multilingual perspective.</h2>
+            <p class="section-intro">My Medical Laboratory Science background adds a practical understanding of accuracy, documentation and evidence-based work.</p>
+          </div>
+        </div>
+        <div class="credentials">
+          <article class="credential">
+            <h3>Medical Laboratory Science</h3>
+            <p>Maseno University · 2020–2024</p>
+          </article>
+          <article class="credential">
+            <h3>Professional registration</h3>
+            <p>Kenya Medical Laboratory Technicians and Technologists Board (KMLTTB).</p>
+          </article>
+          <article class="credential">
+            <h3>Working languages</h3>
+            <p>Fluent in English, Kiswahili and Kalenjin. Kalenjin is my first language.</p>
+          </article>
+        </div>
+        <div class="languages" aria-label="Languages">
+          <span class="language">English</span>
+          <span class="language">Kiswahili</span>
+          <span class="language">Kalenjin</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing" id="contact">
+      <div class="wrap closing-inner">
+        <div>
+          <div class="eyebrow">Let’s work together</div>
+          <h2>Good data begins with careful people.</h2>
+          <p>For AI data, language, annotation or evaluation opportunities, you can reach out through my GitHub profile. I keep direct personal contact details private on this public page.</p>
+        </div>
+        <a class="button button-primary" href="https://github.com/Lazischemes" target="_blank" rel="noopener noreferrer">Visit GitHub profile <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <span><svg class="fmark" viewBox="0 0 400 400" aria-hidden="true"><circle cx="200" cy="200" r="190" fill="#06121f" stroke="url(#gSil)" stroke-width="22"/><circle cx="200" cy="200" r="150" fill="none" stroke="#5fe3ff" stroke-width="8" stroke-dasharray="3 14" opacity=".8"/><g transform="translate(200 200) scale(1.32) translate(-200 -207)" fill="url(#gLet)" stroke="url(#gLet)" stroke-width="5" stroke-linejoin="round"><use href="#skg"/></g></svg>© <span id="year">2026</span> Sammy Meskwet Kipyegon</span>
+    <span>AI data · Language · Evaluation</span>
+  </footer>
+  <script>
+    // Keep the copyright year current without requiring a library.
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+  <script>
+    // Ambient background: drifting data nodes + DNA ribbons along both edges.
+    (() => {
+      const c = document.getElementById("net"), x = c.getContext("2d");
+      const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+      let w, h, n = [], t = 0;
+      function size() {
+        const d = Math.min(devicePixelRatio || 1, 2); w = innerWidth; h = innerHeight;
+        c.width = w * d; c.height = h * d; x.setTransform(d, 0, 0, d, 0, 0);
+        n = Array.from({ length: Math.round(Math.min(70, w * h / 22000)) }, () => ({
+          x: Math.random() * w, y: Math.random() * h, vx: (Math.random() - .5) * .25, vy: (Math.random() - .5) * .25, r: Math.random() < .2 ? 5 : 1.6 }));
+      }
+      function draw() {
+        x.clearRect(0, 0, w, h); t += .004; const amp = w < 700 ? 12 : 26;
+        [[.05, 1], [.95, -1]].forEach(([fx, s]) => {
+          for (let k = 0; k < 2; k++) {
+            x.beginPath();
+            for (let y = -20; y <= h + 20; y += 8) { const px = w * fx + Math.sin(y / 70 + t * s * 3 + k * Math.PI) * amp; y < -19 ? x.moveTo(px, y) : x.lineTo(px, y); }
+            x.strokeStyle = k ? "rgba(220,240,250,.10)" : "rgba(95,227,255,.17)"; x.lineWidth = 1.2; x.stroke();
+          }
+          x.strokeStyle = "rgba(95,227,255,.07)";
+          for (let y = 0; y < h; y += 28) { const a = Math.sin(y / 70 + t * s * 3) * amp; x.beginPath(); x.moveTo(w * fx + a, y); x.lineTo(w * fx - a, y); x.stroke(); }
+        });
+        n.forEach(p => { if (!still) { p.x += p.vx; p.y += p.vy; } if (p.x < 0 || p.x > w) p.vx *= -1; if (p.y < 0 || p.y > h) p.vy *= -1; });
+        for (let i = 0; i < n.length; i++) for (let j = i + 1; j < n.length; j++) {
+          const d = Math.hypot(n[i].x - n[j].x, n[i].y - n[j].y);
+          if (d < 150) { x.strokeStyle = "rgba(95,227,255," + (.13 * (1 - d / 150)) + ")"; x.beginPath(); x.moveTo(n[i].x, n[i].y); x.lineTo(n[j].x, n[j].y); x.stroke(); }
+        }
+        n.forEach(p => { x.beginPath(); x.arc(p.x, p.y, p.r, 0, 6.283);
+          if (p.r > 2) { x.strokeStyle = "rgba(160,235,255,.35)"; x.stroke(); } else { x.fillStyle = "rgba(190,240,255,.5)"; x.fill(); } });
+        if (!still) requestAnimationFrame(draw);
+      }
+      size(); draw(); addEventListener("resize", () => { size(); if (still) draw(); });
+    })();
+  </script>
+</body>
+</html>
