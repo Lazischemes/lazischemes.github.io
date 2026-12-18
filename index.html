@@ -176,6 +176,60 @@
     @keyframes float { 50% { transform: translateY(-8px); } }
     @media (max-width: 800px) { .emblem { width: min(78%, 280px); } }
     @media (prefers-reduced-motion: reduce) { .emblem, .emblem .spin { animation: none; } }
+
+    /* Approved Sammy Meskwet identity: integrated masthead and understated navigation. */
+    :root {
+      --accent: #e7b85e;
+      --accent-ink: #10131b;
+      --line: rgba(198,177,132,.16);
+      --gold-glow: rgba(231,184,94,.10);
+    }
+    .brand-masthead {
+      width: 100%; height: clamp(176px, 17vw, 228px); overflow: hidden; line-height: 0;
+      background: linear-gradient(180deg, #050d1d 0%, #071426 72%, #09182c 100%);
+      position: relative; box-shadow: none;
+    }
+    .brand-masthead img {
+      display: block; width: 100%; height: 100%;
+      object-fit: cover; object-position: center 48%;
+      filter: brightness(.78) saturate(.78);
+    }
+    .brand-masthead:after {
+      content: ""; position: absolute; inset: 0; pointer-events: none;
+      background: linear-gradient(180deg, rgba(5,13,29,.08) 48%, rgba(7,20,38,.32) 78%, #09182c 100%);
+    }
+    .site-nav {
+      width: 100%; max-width: none; height: 64px; justify-content: center;
+      padding: 0 24px; border: 0;
+      background: linear-gradient(180deg, #09182c 0%, #09182c 100%);
+      box-shadow: none; margin-top: -1px;
+    }
+    .site-nav nav { justify-content: center; gap: clamp(18px, 4vw, 48px); }
+    .site-nav nav a { color: #c6d2df; }
+    .site-nav nav a:hover, .site-nav nav a:focus-visible { color: #f0c875; }
+    .site-nav .nav-cta { border-color: rgba(231,184,94,.42); color: #f0c875; }
+    .hero { padding-top: 76px; }
+    .hero-side { justify-items: stretch; }
+    .hero-aside { border-left-color: rgba(231,184,94,.24); }
+    .section:before { background: linear-gradient(90deg, #e7b85e, rgba(95,227,255,.18), transparent); }
+    .button-primary { background: linear-gradient(120deg, #f1ce82, #d9a746); }
+    .project-link { color: #e7b85e; }
+    @media (max-width: 800px) {
+      .brand-masthead { height: 176px; }
+      .brand-masthead img { object-position: center 48%; }
+      .site-nav { height: 62px; }
+      .site-nav nav { gap: 16px; }
+    }
+    @media (max-width: 560px) {
+      .brand-masthead { height: 142px; }
+      .brand-masthead img { object-position: center 48%; }
+      .site-nav { height: 58px; padding: 0 12px; }
+      .site-nav nav { gap: 12px; }
+      .site-nav nav a { font-size: 9px; letter-spacing: .04em; }
+      .site-nav nav a:not(.nav-cta) { display: inline; }
+      .site-nav .nav-cta { padding: 7px 9px; }
+      .hero { padding-top: 58px; }
+    }
   </style>
 </head>
 <body>
@@ -185,14 +239,12 @@
 <radialGradient id="gDisc" cx="50%" cy="45%" r="60%"><stop offset="0" stop-color="#0d2c44"/><stop offset="1" stop-color="#050f1b"/></radialGradient>
 <g id="skg" transform="translate(102.4 232.6) scale(0.0768)"><path d="M413 92Q315 92 234 63Q152 34 102 -22Q52 -79 47 -162Q45 -196 58 -237Q71 -278 94 -318Q118 -359 150 -392Q183 -424 220 -441Q223 -443 230 -444Q236 -445 239 -445Q245 -445 245 -442Q245 -437 230 -426Q188 -393 161 -350Q133 -307 119 -258Q105 -209 105 -159Q105 -100 130 -58Q156 -15 199 12Q242 40 297 53Q352 66 412 66Q479 66 544 51Q610 36 664 8Q747 -36 796 -101Q844 -166 844 -230Q844 -264 830 -295Q815 -326 783 -351Q759 -370 724 -387Q690 -404 652 -420Q613 -436 576 -452Q539 -469 511 -488Q471 -515 452 -546Q434 -577 434 -608Q434 -645 456 -680Q477 -715 514 -744Q552 -772 599 -788Q640 -802 688 -810Q737 -818 784 -818Q823 -818 858 -812Q894 -807 921 -793Q955 -777 973 -750Q991 -724 991 -695Q991 -655 955 -625Q942 -615 926 -606Q910 -598 888 -592Q884 -591 879 -591Q867 -591 867 -598Q867 -602 874 -606Q880 -611 893 -612Q923 -616 938 -635Q954 -654 954 -679Q954 -705 936 -730Q919 -756 883 -774Q847 -791 791 -791Q759 -791 720 -784Q682 -777 637 -761Q582 -742 546 -705Q509 -668 509 -626Q509 -600 526 -574Q544 -547 583 -523Q616 -503 658 -484Q700 -464 743 -444Q786 -425 821 -403Q876 -369 900 -330Q924 -291 924 -250Q924 -202 896 -154Q867 -105 821 -62Q775 -20 720 13Q656 51 576 72Q495 92 413 92Z"/><path d="M2056 185Q1986 185 1920 142Q1855 98 1809 -3Q1789 -48 1776 -94Q1764 -140 1758 -180Q1752 -220 1752 -246Q1752 -278 1759 -282Q1778 -280 1822 -298Q1867 -316 1928 -351Q1990 -386 2062 -436Q2133 -485 2206 -547Q2278 -609 2345 -681Q2412 -753 2463 -832Q2470 -843 2474 -848Q2478 -853 2482 -853Q2487 -853 2491 -848Q2495 -844 2495 -839Q2495 -831 2488 -820Q2440 -740 2374 -664Q2309 -587 2235 -520Q2161 -453 2086 -399Q2011 -345 1943 -309Q1875 -273 1823 -260Q1820 -262 1820 -250Q1820 -233 1827 -196Q1834 -158 1848 -110Q1863 -63 1884 -14Q1922 75 1974 108Q2025 142 2080 142Q2115 142 2152 128Q2189 114 2220 90Q2251 65 2268 32Q2274 22 2277 22Q2284 22 2284 30Q2284 33 2282 36Q2281 40 2276 51Q2262 79 2230 110Q2197 142 2152 164Q2108 185 2056 185ZM1207 172Q1139 172 1076 154Q1012 135 962 99Q911 63 882 11Q852 -41 852 -107Q852 -155 866 -192Q881 -230 902 -255Q924 -280 946 -293Q967 -306 981 -306Q991 -306 991 -300Q991 -295 986 -292Q963 -280 939 -257Q915 -234 899 -197Q883 -160 883 -105Q883 -45 908 -2Q934 40 976 67Q1017 94 1065 106Q1113 119 1157 119Q1255 119 1340 81Q1425 43 1496 -20Q1566 -84 1620 -162Q1674 -240 1709 -320Q1722 -349 1740 -390Q1758 -430 1779 -476Q1800 -522 1820 -566Q1840 -610 1856 -646Q1873 -681 1883 -700Q1816 -692 1738 -686Q1661 -679 1591 -659Q1513 -637 1464 -595Q1414 -553 1390 -504Q1367 -455 1367 -412Q1367 -360 1393 -326Q1419 -293 1468 -293Q1505 -293 1534 -314Q1563 -336 1580 -370Q1597 -405 1597 -444Q1597 -460 1594 -471Q1591 -482 1591 -488Q1591 -495 1596 -495Q1603 -495 1609 -483Q1619 -460 1619 -438Q1619 -391 1596 -354Q1573 -316 1537 -294Q1501 -272 1461 -272Q1414 -272 1380 -294Q1345 -317 1326 -354Q1307 -391 1307 -434Q1307 -483 1334 -534Q1361 -584 1421 -626Q1481 -667 1579 -689Q1661 -707 1746 -712Q1831 -718 1896 -724Q1931 -778 1953 -792Q1975 -807 1993 -807Q2011 -807 2022 -797Q2032 -787 2032 -773Q2032 -753 2004 -730Q1977 -708 1912 -701Q1880 -642 1853 -570Q1826 -497 1799 -418Q1772 -339 1740 -261Q1686 -131 1612 -34Q1538 64 1438 118Q1338 172 1207 172ZM1931 -726Q1956 -728 1979 -740Q2002 -753 2002 -768Q2002 -778 1992 -778Q1983 -778 1967 -766Q1951 -755 1931 -726Z"/></g></defs></svg>
   <canvas id="net" aria-hidden="true"></canvas>
-  <header class="wrap topbar">
-    <a class="brand" href="#top" aria-label="Sammy Meskwet Kipyegon home">
-      <span class="brand-mark" aria-hidden="true">
-        <svg viewBox="0 0 400 400" aria-hidden="true"><circle cx="200" cy="200" r="190" fill="#06121f" stroke="url(#gSil)" stroke-width="22"/><circle cx="200" cy="200" r="150" fill="none" stroke="#5fe3ff" stroke-width="8" stroke-dasharray="3 14" opacity=".8"/><g transform="translate(200 200) scale(1.32) translate(-200 -207)" fill="url(#gLet)" stroke="url(#gLet)" stroke-width="5" stroke-linejoin="round"><use href="#skg"/></g></svg>
-      </span>
-      <span class="wordmark">SAMMY MESKWET KIPYEGON<span>.</span></span>
-    </a>
+  <div class="brand-masthead" aria-label="Sammy Meskwet personal brand">
+    <img src="brand-banner.jpg" alt="Sammy Meskwet — Analyze, Innovate, Excel" />
+  </div>
+  <header class="topbar site-nav">
     <nav aria-label="Main navigation">
+      <a href="#top">Home</a>
       <a href="#expertise">Expertise</a>
       <a href="#work">Selected work</a>
       <a href="#background">Background</a>
@@ -212,15 +264,7 @@
         </div>
       </div>
       <div class="hero-side">
-        <svg class="emblem" viewBox="0 0 400 400" role="img" aria-label="SK monogram emblem">
-<circle cx="200" cy="200" r="196" fill="url(#gDisc)" stroke="url(#gSil)" stroke-width="3"/>
-<g class="spin"><path d="M388.0 200.0L379.0 200.0M387.7 209.8L383.7 209.6M387.0 219.7L383.0 219.2M385.7 229.4L381.7 228.8M383.9 239.1L380.0 238.3M381.6 248.7L372.9 246.3M378.8 258.1L375.0 256.9M375.5 267.4L371.8 265.9M371.7 276.5L368.1 274.8M367.5 285.4L363.9 283.5M362.8 294.0L355.0 289.5M357.7 302.4L354.3 300.2M352.1 310.5L348.9 308.2M346.1 318.3L343.0 315.8M339.7 325.8L336.7 323.1M332.9 332.9L326.6 326.6M325.8 339.7L323.1 336.7M318.3 346.1L315.8 343.0M310.5 352.1L308.2 348.9M302.4 357.7L300.2 354.3M294.0 362.8L289.5 355.0M285.4 367.5L283.5 363.9M276.5 371.7L274.8 368.1M267.4 375.5L265.9 371.8M258.1 378.8L256.9 375.0M248.7 381.6L246.3 372.9M239.1 383.9L238.3 380.0M229.4 385.7L228.8 381.7M219.7 387.0L219.2 383.0M209.8 387.7L209.6 383.7M200.0 388.0L200.0 379.0M190.2 387.7L190.4 383.7M180.3 387.0L180.8 383.0M170.6 385.7L171.2 381.7M160.9 383.9L161.7 380.0M151.3 381.6L153.7 372.9M141.9 378.8L143.1 375.0M132.6 375.5L134.1 371.8M123.5 371.7L125.2 368.1M114.6 367.5L116.5 363.9M106.0 362.8L110.5 355.0M97.6 357.7L99.8 354.3M89.5 352.1L91.8 348.9M81.7 346.1L84.2 343.0M74.2 339.7L76.9 336.7M67.1 332.9L73.4 326.6M60.3 325.8L63.3 323.1M53.9 318.3L57.0 315.8M47.9 310.5L51.1 308.2M42.3 302.4L45.7 300.2M37.2 294.0L45.0 289.5M32.5 285.4L36.1 283.5M28.3 276.5L31.9 274.8M24.5 267.4L28.2 265.9M21.2 258.1L25.0 256.9M18.4 248.7L27.1 246.3M16.1 239.1L20.0 238.3M14.3 229.4L18.3 228.8M13.0 219.7L17.0 219.2M12.3 209.8L16.3 209.6M12.0 200.0L21.0 200.0M12.3 190.2L16.3 190.4M13.0 180.3L17.0 180.8M14.3 170.6L18.3 171.2M16.1 160.9L20.0 161.7M18.4 151.3L27.1 153.7M21.2 141.9L25.0 143.1M24.5 132.6L28.2 134.1M28.3 123.5L31.9 125.2M32.5 114.6L36.1 116.5M37.2 106.0L45.0 110.5M42.3 97.6L45.7 99.8M47.9 89.5L51.1 91.8M53.9 81.7L57.0 84.2M60.3 74.2L63.3 76.9M67.1 67.1L73.4 73.4M74.2 60.3L76.9 63.3M81.7 53.9L84.2 57.0M89.5 47.9L91.8 51.1M97.6 42.3L99.8 45.7M106.0 37.2L110.5 45.0M114.6 32.5L116.5 36.1M123.5 28.3L125.2 31.9M132.6 24.5L134.1 28.2M141.9 21.2L143.1 25.0M151.3 18.4L153.7 27.1M160.9 16.1L161.7 20.0M170.6 14.3L171.2 18.3M180.3 13.0L180.8 17.0M190.2 12.3L190.4 16.3M200.0 12.0L200.0 21.0M209.8 12.3L209.6 16.3M219.7 13.0L219.2 17.0M229.4 14.3L228.8 18.3M239.1 16.1L238.3 20.0M248.7 18.4L246.3 27.1M258.1 21.2L256.9 25.0M267.4 24.5L265.9 28.2M276.5 28.3L274.8 31.9M285.4 32.5L283.5 36.1M294.0 37.2L289.5 45.0M302.4 42.3L300.2 45.7M310.5 47.9L308.2 51.1M318.3 53.9L315.8 57.0M325.8 60.3L323.1 63.3M332.9 67.1L326.6 73.4M339.7 74.2L336.7 76.9M346.1 81.7L343.0 84.2M352.1 89.5L348.9 91.8M357.7 97.6L354.3 99.8M362.8 106.0L355.0 110.5M367.5 114.6L363.9 116.5M371.7 123.5L368.1 125.2M375.5 132.6L371.8 134.1M378.8 141.9L375.0 143.1M381.6 151.3L372.9 153.7M383.9 160.9L380.0 161.7M385.7 170.6L381.7 171.2M387.0 180.3L383.0 180.8M387.7 190.2L383.7 190.4" stroke="#bfe9ff" stroke-width="1.2" opacity=".6" fill="none"/></g>
-<circle cx="200" cy="200" r="118" fill="#06121f" stroke="url(#gSil)" stroke-width="2.5"/>
-<circle cx="200" cy="200" r="112" fill="none" stroke="#2fd0f5" stroke-opacity=".5"/>
-<path d="M350.0 200.0 L354.1 205.4 L357.1 211.0 L358.1 216.6 L356.8 222.0 L353.4 227.1 L348.6 231.6 L343.1 235.7 L338.2 239.6 L334.5 243.7 L332.6 248.3 L332.5 253.5 L333.7 259.5 L335.4 266.0 L336.7 272.7 L336.7 278.9 L334.8 284.3 L331.1 288.4 L325.6 291.3 L319.2 293.1 L312.5 294.4 L306.5 295.9 L301.6 298.1 L298.1 301.6 L295.9 306.5 L294.4 312.5 L293.1 319.2 L291.3 325.6 L288.4 331.1 L284.3 334.8 L278.9 336.7 L272.7 336.7 L266.0 335.4 L259.5 333.7 L253.5 332.5 L248.3 332.6 L243.7 334.5 L239.6 338.2 L235.7 343.1 L231.6 348.6 L227.1 353.4 L222.0 356.8 L216.6 358.1 L211.0 357.1 L205.4 354.1 L200.0 350.0 L194.9 345.7 L190.1 342.2 L185.3 340.3 L180.3 340.3 L175.0 342.0 L169.2 344.9 L163.1 348.0 L156.9 350.2 L151.0 350.8 L145.7 349.3 L141.2 345.7 L137.5 340.4 L134.5 334.3 L131.8 328.2 L128.9 323.2 L125.3 319.6 L120.6 317.6 L114.9 317.1 L108.4 317.2 L101.6 317.3 L95.2 316.4 L89.7 314.2 L85.8 310.3 L83.6 304.8 L82.7 298.4 L82.8 291.6 L82.9 285.1 L82.4 279.4 L80.4 274.7 L76.8 271.1 L71.8 268.2 L65.7 265.5 L59.6 262.5 L54.3 258.8 L50.7 254.3 L49.2 249.0 L49.8 243.1 L52.0 236.9 L55.1 230.8 L58.0 225.0 L59.7 219.7 L59.7 214.7 L57.8 209.9 L54.3 205.1 L50.0 200.0 L45.9 194.6 L42.9 189.0 L41.9 183.4 L43.2 178.0 L46.6 172.9 L51.4 168.4 L56.9 164.3 L61.8 160.4 L65.5 156.3 L67.4 151.7 L67.5 146.5 L66.3 140.5 L64.6 134.0 L63.3 127.3 L63.3 121.1 L65.2 115.7 L68.9 111.6 L74.4 108.7 L80.8 106.9 L87.5 105.6 L93.5 104.1 L98.4 101.9 L101.9 98.4 L104.1 93.5 L105.6 87.5 L106.9 80.8 L108.7 74.4 L111.6 68.9 L115.7 65.2 L121.1 63.3 L127.3 63.3 L134.0 64.6 L140.5 66.3 L146.5 67.5 L151.7 67.4 L156.3 65.5 L160.4 61.8 L164.3 56.9 L168.4 51.4 L172.9 46.6 L178.0 43.2 L183.4 41.9 L189.0 42.9 L194.6 45.9 L200.0 50.0 L205.1 54.3 L209.9 57.8 L214.7 59.7 L219.7 59.7 L225.0 58.0 L230.8 55.1 L236.9 52.0 L243.1 49.8 L249.0 49.2 L254.3 50.7 L258.8 54.3 L262.5 59.6 L265.5 65.7 L268.2 71.8 L271.1 76.8 L274.7 80.4 L279.4 82.4 L285.1 82.9 L291.6 82.8 L298.4 82.7 L304.8 83.6 L310.3 85.8 L314.2 89.7 L316.4 95.2 L317.3 101.6 L317.2 108.4 L317.1 114.9 L317.6 120.6 L319.6 125.3 L323.2 128.9 L328.2 131.8 L334.3 134.5 L340.4 137.5 L345.7 141.2 L349.3 145.7 L350.8 151.0 L350.2 156.9 L348.0 163.1 L344.9 169.2 L342.0 175.0 L340.3 180.3 L340.3 185.3 L342.2 190.1 L345.7 194.9 L350.0 200.0" fill="none" stroke="#5fe3ff" stroke-width="2"/><path d="M350.0 200.0 L345.7 205.1 L342.2 209.9 L340.3 214.7 L340.3 219.7 L342.0 225.0 L344.9 230.8 L348.0 236.9 L350.2 243.1 L350.8 249.0 L349.3 254.3 L345.7 258.8 L340.4 262.5 L334.3 265.5 L328.2 268.2 L323.2 271.1 L319.6 274.7 L317.6 279.4 L317.1 285.1 L317.2 291.6 L317.3 298.4 L316.4 304.8 L314.2 310.3 L310.3 314.2 L304.8 316.4 L298.4 317.3 L291.6 317.2 L285.1 317.1 L279.4 317.6 L274.7 319.6 L271.1 323.2 L268.2 328.2 L265.5 334.3 L262.5 340.4 L258.8 345.7 L254.3 349.3 L249.0 350.8 L243.1 350.2 L236.9 348.0 L230.8 344.9 L225.0 342.0 L219.7 340.3 L214.7 340.3 L209.9 342.2 L205.1 345.7 L200.0 350.0 L194.6 354.1 L189.0 357.1 L183.4 358.1 L178.0 356.8 L172.9 353.4 L168.4 348.6 L164.3 343.1 L160.4 338.2 L156.3 334.5 L151.7 332.6 L146.5 332.5 L140.5 333.7 L134.0 335.4 L127.3 336.7 L121.1 336.7 L115.7 334.8 L111.6 331.1 L108.7 325.6 L106.9 319.2 L105.6 312.5 L104.1 306.5 L101.9 301.6 L98.4 298.1 L93.5 295.9 L87.5 294.4 L80.8 293.1 L74.4 291.3 L68.9 288.4 L65.2 284.3 L63.3 278.9 L63.3 272.7 L64.6 266.0 L66.3 259.5 L67.5 253.5 L67.4 248.3 L65.5 243.7 L61.8 239.6 L56.9 235.7 L51.4 231.6 L46.6 227.1 L43.2 222.0 L41.9 216.6 L42.9 211.0 L45.9 205.4 L50.0 200.0 L54.3 194.9 L57.8 190.1 L59.7 185.3 L59.7 180.3 L58.0 175.0 L55.1 169.2 L52.0 163.1 L49.8 156.9 L49.2 151.0 L50.7 145.7 L54.3 141.2 L59.6 137.5 L65.7 134.5 L71.8 131.8 L76.8 128.9 L80.4 125.3 L82.4 120.6 L82.9 114.9 L82.8 108.4 L82.7 101.6 L83.6 95.2 L85.8 89.7 L89.7 85.8 L95.2 83.6 L101.6 82.7 L108.4 82.8 L114.9 82.9 L120.6 82.4 L125.3 80.4 L128.9 76.8 L131.8 71.8 L134.5 65.7 L137.5 59.6 L141.2 54.3 L145.7 50.7 L151.0 49.2 L156.9 49.8 L163.1 52.0 L169.2 55.1 L175.0 58.0 L180.3 59.7 L185.3 59.7 L190.1 57.8 L194.9 54.3 L200.0 50.0 L205.4 45.9 L211.0 42.9 L216.6 41.9 L222.0 43.2 L227.1 46.6 L231.6 51.4 L235.7 56.9 L239.6 61.8 L243.7 65.5 L248.3 67.4 L253.5 67.5 L259.5 66.3 L266.0 64.6 L272.7 63.3 L278.9 63.3 L284.3 65.2 L288.4 68.9 L291.3 74.4 L293.1 80.8 L294.4 87.5 L295.9 93.5 L298.1 98.4 L301.6 101.9 L306.5 104.1 L312.5 105.6 L319.2 106.9 L325.6 108.7 L331.1 111.6 L334.8 115.7 L336.7 121.1 L336.7 127.3 L335.4 134.0 L333.7 140.5 L332.5 146.5 L332.6 151.7 L334.5 156.3 L338.2 160.4 L343.1 164.3 L348.6 168.4 L353.4 172.9 L356.8 178.0 L358.1 183.4 L357.1 189.0 L354.1 194.6 L350.0 200.0" fill="none" stroke="#d6efff" stroke-width="1.5" opacity=".75"/>
-<path d="M358.0 217.8L340.1 215.8M333.1 246.6L350.1 252.5M334.6 284.6L319.4 275.0M299.7 299.7L312.4 312.4M284.6 334.6L275.0 319.4M246.6 333.1L252.5 350.1M217.8 358.0L215.8 340.1M215.8 59.9L217.8 42.0M252.5 49.9L246.6 66.9M275.0 80.6L284.6 65.4M312.4 87.6L299.7 100.3M319.4 125.0L334.6 115.4M350.1 147.5L333.1 153.4M340.1 184.2L358.0 182.2" stroke="#7fe9ff" stroke-width="1.1" opacity=".75"/><path d="M184.2 340.1L185.6 328.2L179.9 321.3M153.4 333.1L157.4 321.8L165.5 318.1M125.0 319.4L129.2 312.6L126.9 303.9M100.3 299.7L112.3 287.7L121.0 287.7M80.6 275.0L87.4 270.8L89.1 261.8M66.9 246.6L78.2 242.6L86.2 246.6M59.9 215.8L67.8 214.9L74.7 220.8M59.9 184.2L76.8 186.1L83.6 180.7M66.9 153.4L78.2 157.4L81.9 165.5M80.6 125.0L95.0 134.0L96.9 142.5M100.3 100.3L112.3 112.3L112.3 121.0M125.0 80.6L129.2 87.4L126.9 96.1M153.4 66.9L156.1 74.5L151.8 82.5M184.2 59.9L186.1 76.8L180.7 83.6" stroke="#6fe4ff" stroke-width="1.3" fill="none"/><g fill="#e8fbff"><circle cx="179.9" cy="321.3" r="2.6"/><circle cx="165.5" cy="318.1" r="2.6"/><circle cx="126.9" cy="303.9" r="2.6"/><circle cx="121.0" cy="287.7" r="2.6"/><circle cx="89.1" cy="261.8" r="2.6"/><circle cx="86.2" cy="246.6" r="2.6"/><circle cx="74.7" cy="220.8" r="2.6"/><circle cx="83.6" cy="180.7" r="2.6"/><circle cx="81.9" cy="165.5" r="2.6"/><circle cx="96.9" cy="142.5" r="2.6"/><circle cx="112.3" cy="121.0" r="2.6"/><circle cx="126.9" cy="96.1" r="2.6"/><circle cx="151.8" cy="82.5" r="2.6"/><circle cx="180.7" cy="83.6" r="2.6"/></g>
-<g fill="url(#gLet)" stroke="url(#gLet)" stroke-width="3" stroke-linejoin="round"><use href="#skg"/></g></svg>
-      <aside class="hero-aside" aria-label="Professional focus">
+        <aside class="hero-aside" aria-label="Professional focus">
         <div>
           <div class="aside-label">Primary focus</div>
           <div class="aside-value">AI data quality<br>& language evaluation</div>
@@ -277,25 +321,25 @@
             <div class="project-top"><span class="tag">Image annotation</span><span class="number">01</span></div>
             <h3>English Image Annotation</h3>
             <p>Examples and supporting material related to image annotation, labelling and visual-data categorisation for AI training workflows.</p>
-            <a class="project-link" href="https://github.com/Meskwet/english-image-annotation-portfolio" target="_blank" rel="noopener noreferrer">View project repository <span aria-hidden="true">↗</span></a>
+            <a class="project-link" href="https://github.com/Lazischemes/english-image-annotation-portfolio" target="_blank" rel="noopener noreferrer">View project repository <span aria-hidden="true">↗</span></a>
           </article>
           <article class="project">
             <div class="project-top"><span class="tag">Audio & transcription</span><span class="number">02</span></div>
             <h3>Transcription & Audio Annotation</h3>
             <p>A dedicated portfolio area for audio annotation and transcription work, demonstrating careful listening, language handling and structured outputs.</p>
-            <a class="project-link" href="https://github.com/Meskwet/transcription-audio-annotation-portfolio" target="_blank" rel="noopener noreferrer">View project repository <span aria-hidden="true">↗</span></a>
+            <a class="project-link" href="https://github.com/Lazischemes/transcription-audio-annotation-portfolio" target="_blank" rel="noopener noreferrer">View project repository <span aria-hidden="true">↗</span></a>
           </article>
           <article class="project">
             <div class="project-top"><span class="tag">Localisation</span><span class="number">03</span></div>
             <h3>English–Swahili Localisation</h3>
             <p>Language-focused work centred on meaning, clarity and natural expression across English and Kiswahili.</p>
-            <a class="project-link" href="https://github.com/Meskwet/english-swahili-localization-portfolio" target="_blank" rel="noopener noreferrer">View project repository <span aria-hidden="true">↗</span></a>
+            <a class="project-link" href="https://github.com/Lazischemes/english-swahili-localization-portfolio" target="_blank" rel="noopener noreferrer">View project repository <span aria-hidden="true">↗</span></a>
           </article>
           <article class="project">
             <div class="project-top"><span class="tag">AI data projects</span><span class="number">04</span></div>
             <h3>AI Data Annotation</h3>
             <p>A broader project space for AI data annotation and evaluation examples, bringing together structured work and quality-focused processes.</p>
-            <a class="project-link" href="https://github.com/Meskwet/ai-data-annotation-portfolio" target="_blank" rel="noopener noreferrer">View project repository <span aria-hidden="true">↗</span></a>
+            <a class="project-link" href="https://github.com/Lazischemes/ai-data-annotation-portfolio" target="_blank" rel="noopener noreferrer">View project repository <span aria-hidden="true">↗</span></a>
           </article>
         </div>
       </div>
